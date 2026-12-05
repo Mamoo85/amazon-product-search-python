@@ -1,0 +1,85 @@
+{
+ "source": "Real rows from transparent_meteorite/amazon-product-search, keyword 'wireless mouse' on amazon.com, run on 2026-10-09. The availability column is left out of this file.",
+ "rows": [
+  {
+   "asin": "B004YAVF8I",
+   "title": "Logitech M185 Compact Ambidextrous 2.4 GHz Wireless Mouse - Swift Grey",
+   "brand": "Logitech",
+   "price": 14.85,
+   "listPrice": 17.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviewCount": 45306,
+   "isPrime": true,
+   "isSponsored": false,
+   "badges": [
+    "Amazon's Choice"
+   ],
+   "boughtInPastMonth": "10K+ bought in past month",
+   "monthlyPurchaseVolume": null,
+   "url": "https://www.amazon.com/dp/B004YAVF8I",
+   "marketplace": "US",
+   "scrapedAt": "2026-10-09T21:04:56.411Z"
+  },
+  {
+   "asin": "B07CMS5Q6P",
+   "title": "Logitech G305 Lightspeed Wireless Gaming Mouse - Black",
+   "brand": "Logitech G",
+   "price": 29.99,
+   "listPrice": 49.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviewCount": 40230,
+   "isPrime": true,
+   "isSponsored": false,
+   "badges": [
+    "Amazon's Choice"
+   ],
+   "boughtInPastMonth": "10K+ bought in past month",
+   "monthlyPurchaseVolume": null,
+   "url": "https://www.amazon.com/dp/B07CMS5Q6P",
+   "marketplace": "US",
+   "scrapedAt": "2026-10-09T21:04:59.465Z"
+  },
+  {
+   "asin": "B015NBTAOW",
+   "title": "TECKNET Wireless Mouse, 2.4G Ergonomic Computer Mouse, 2600 DPI, Purple",
+   "brand": "TECKNET",
+   "price": 8.99,
+   "listPrice": 9.99,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviewCount": 79556,
+   "isPrime": false,
+   "isSponsored": false,
+   "badges": [
+    "Limited time deal"
+   ],
+   "boughtInPastMonth": "10K+ bought in past month",
+   "monthlyPurchaseVolume": null,
+   "url": "https://www.amazon.com/dp/B015NBTAOW",
+   "marketplace": "US",
+   "scrapedAt": "2026-10-09T21:05:01.515Z"
+  },
+  {
+   "asin": "B0BXNR9DB6",
+   "title": "Logitech M240 Compact Silent Bluetooth Wireless Mouse - Graphite",
+   "brand": "Logitech",
+   "price": 21.99,
+   "listPrice": null,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviewCount": 11717,
+   "isPrime": true,
+   "isSponsored": false,
+   "badges": [
+    "Amazon's Choice"
+   ],
+   "boughtInPastMonth": "10K+ bought in past month",
+   "monthlyPurchaseVolume": null,
+   "url": "https://www.amazon.com/dp/B0BXNR9DB6",
+   "marketplace": "US",
+   "scrapedAt": "2026-10-09T21:05:05.834Z"
+  }
+ ]
+}
